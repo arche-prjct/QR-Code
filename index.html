@@ -15,34 +15,32 @@
 
     body{
       background-color: hsl(212, 45%, 89%);
-      margin: 30px;
-      font-family: 'Outfit', sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
+      max-height: auto;
     }
 
     .qr-component{
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
+      min-height: 100vh;
     }
     .qr-box{
       background-color: white;
       border-radius: 20px;
-      width: 320px;
-      height: 500px;
-      padding: 10px
+      box-sizing: border-box;
     }
 
     .qr-img{
       display: block;
       width: 300px;
-      margin: 10px auto 10px auto;
-      border-radius: 15px;
+      padding: 10px;
+      border-radius: 20px;
     }
 
     .qr-text1{
       text-align: center;
-      font-size: 20px;
+      font-size: 18px;
       color: rgb(0, 0, 88);
     }
 
@@ -56,13 +54,13 @@
 </head>
 <body>
 
-  <div class="qr-component">
+  <main class="qr-component">
     <div class="qr-box">
       <img src="./images/image-qr-code.png" alt="QR code" class="qr-img">
-      <p class="qr-text1"><strong>Improve your front-end <br> skills by building projects</strong></p>
+      <h1 class="qr-text1"><strong>Improve your front-end <br> skills by building projects</strong></h1>
       <p class="qr-text2">Scan the QR code to visit Frontend <br> Mentor and take your coding skills to <br>the next level</p>
     </div>
-  </div>
+  </main>
   
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
