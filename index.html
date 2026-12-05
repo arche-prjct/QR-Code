@@ -20,14 +20,15 @@
       --clr-slt500: hsl(216, 15%, 48%);
       --clr-slt900: hsl(218, 44%, 22%);
       --clr-white: hsl(0, 0%, 100%);
+      --clr-blue: hsl(228, 45%, 44%);
     }
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-
+    .attribution { font-size: clamp(0.6875rem, 0.6rem + 0.5vw, 0.875rem); text-align: center; }
+    .attribution a { color: var(--clr-blue); }
+    
     body{
-      background-color: hsl(212, 45%, 89%);
-      font-family: Arial, Helvetica, sans-serif;
-      max-height: auto;
+      background-color: var(--clr-slt300);
+      font-family: 'Outfit', sans-serif;
+      box-sizing: border-box;
     }
 
     .qr-component{
@@ -37,29 +38,30 @@
       min-height: 100vh;
     }
     .qr-box{
-      background-color: white;
-      border-radius: 20px;
-      box-sizing: border-box;
+      background-color: var(--clr-white);
+      border-radius: 1.25rem;
+      padding: 0.313rem;
     }
 
     .qr-img{
       display: block;
-      width: 300px;
-      padding: 10px;
-      border-radius: 20px;
+      width: 18.75rem;
+      padding: 0.625rem;
+      border-radius: 1.25rem;
     }
 
     .qr-text1{
       text-align: center;
-      font-size: 18px;
-      color: rgb(0, 0, 88);
+      font-size: clamp(1.25rem, 1.15rem + 0.5vw, 1.563rem);
+      font-weight: 700;
+      color: var(--clr-slt900);
     }
 
     .qr-text2{
       text-align: center;
-      font-size: 15px;
-      color: grey;
-      line-height: 1.5;
+      font-size: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      font-weight: 400;
+      color: var(--clr-slt500);
     }
   </style>
 </head>
@@ -68,7 +70,7 @@
   <main class="qr-component">
     <div class="qr-box">
       <img src="./images/image-qr-code.png" alt="QR code" class="qr-img">
-      <h1 class="qr-text1"><strong>Improve your front-end <br> skills by building projects</strong></h1>
+      <h1 class="qr-text1">Improve your front-end <br> skills by building projects</h1>
       <p class="qr-text2">Scan the QR code to visit Frontend <br> Mentor and take your coding skills to <br>the next level</p>
     </div>
   </main>
